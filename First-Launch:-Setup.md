@@ -126,4 +126,3 @@ GITHUB_TOKEN="ВАШ_GITHUB_PAT"
 python main.py
 ```
 
-Теперь вы готовы к работе с GitGemini Pro! Переходите к разделу [**Первый запуск и начало работы**](Getting-Started) для дальнейших инструкций.
